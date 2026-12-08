@@ -30,11 +30,11 @@ Important caveat: Lean guarantees that the *proof* follows from the *statement*.
 ### Linux / macOS
 
 ```bash
-curl https://elan.lean-lang.org/elan-init.sh -sSf | sh
+./install-lean.sh
 ```
 
-- This installs `elan`, the Lean version manager. It downloads the right compiler for each project.
-- Restart your shell, then check:
+- This installs `elan`, the Lean version manager, and the stable Lean toolchain.
+- The script adds `~/.elan/bin` to `~/.profile`. Open a new shell or source the profile, then check:
 
 ```bash
 lean --version
